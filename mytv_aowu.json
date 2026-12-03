@@ -1032,7 +1032,8 @@
       "type": 0,
       "url": "https://gcore.jsdelivr.net/gh/mary20050218/pyjuhe@931bf80b5cc7381a70124012e4b4c9f162f4fc3b/tvbox_live_v23_direct_ok200.txt",
       "playerType": 2
-    }
+    },
+    {"name": "咪咕直播", "type": 0, "url": "https://gcore.jsdelivr.net/gh/mary20050218/pyjuhe@3915993f7d0f80a682a55c3166d49fd7eb1fc474/migu-n1.m3u", "playerType": 2}
   ],
   "parses": [
     {
