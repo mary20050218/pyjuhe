@@ -975,33 +975,33 @@
   ],
   "lives": [
     {
-      "name": "央视+卫视精简",
+      "name": "央视+卫视融合多线路",
       "type": 0,
-      "url": "https://gcore.jsdelivr.net/gh/mary20050218/pyjuhe@2f09f44b44db3193bf18ceac23aab31e0e841ed8/tvbox_cctv_migu_weishi_best.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/mary20050218/pyjuhe@main/tvbox_clun_fusion.m3u",
       "playerType": 2
     },
     {
       "name": "卫视精简(IPv4)",
       "type": 0,
-      "url": "https://gcore.jsdelivr.net/gh/mary20050218/pyjuhe@942196527ad6a5ae232c05f1db1f3469138eccef/tvbox_weishi_best.txt",
+      "url": "https://cdn.jsdelivr.net/gh/mary20050218/pyjuhe@942196527ad6a5ae232c05f1db1f3469138eccef/tvbox_weishi_best.txt",
       "playerType": 2
     },
     {
       "name": "卫视多线路(IPv4)",
       "type": 0,
-      "url": "https://gcore.jsdelivr.net/gh/mary20050218/pyjuhe@942196527ad6a5ae232c05f1db1f3469138eccef/tvbox_weishi_multi.txt",
+      "url": "https://cdn.jsdelivr.net/gh/mary20050218/pyjuhe@942196527ad6a5ae232c05f1db1f3469138eccef/tvbox_weishi_multi.txt",
       "playerType": 2
     },
     {
       "name": "卫视IPv6备用",
       "type": 0,
-      "url": "https://gcore.jsdelivr.net/gh/mary20050218/pyjuhe@942196527ad6a5ae232c05f1db1f3469138eccef/tvbox_weishi_fanmingming_ipv6.txt",
+      "url": "https://cdn.jsdelivr.net/gh/mary20050218/pyjuhe@942196527ad6a5ae232c05f1db1f3469138eccef/tvbox_weishi_fanmingming_ipv6.txt",
       "playerType": 2
     },
     {
       "name": "Kimentanm",
       "type": 0,
-      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "playerType": 2
     },
     {
@@ -1053,20 +1053,26 @@
     {
       "name": "电视直播v2.3直连",
       "type": 0,
-      "url": "https://gcore.jsdelivr.net/gh/mary20050218/pyjuhe@931bf80b5cc7381a70124012e4b4c9f162f4fc3b/tvbox_live_v23_direct.txt",
+      "url": "https://cdn.jsdelivr.net/gh/mary20050218/pyjuhe@931bf80b5cc7381a70124012e4b4c9f162f4fc3b/tvbox_live_v23_direct.txt",
       "playerType": 2
     },
     {
       "name": "电视直播v2.3-HEAD200",
       "type": 0,
-      "url": "https://gcore.jsdelivr.net/gh/mary20050218/pyjuhe@931bf80b5cc7381a70124012e4b4c9f162f4fc3b/tvbox_live_v23_direct_ok200.txt",
+      "url": "https://cdn.jsdelivr.net/gh/mary20050218/pyjuhe@931bf80b5cc7381a70124012e4b4c9f162f4fc3b/tvbox_live_v23_direct_ok200.txt",
       "playerType": 2
     },
     {
       "name": "咪咕直播",
       "type": 0,
-      "url": "https://gcore.jsdelivr.net/gh/mary20050218/pyjuhe@3915993f7d0f80a682a55c3166d49fd7eb1fc474/migu-n1.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/mary20050218/pyjuhe@3915993f7d0f80a682a55c3166d49fd7eb1fc474/migu-n1.m3u",
       "playerType": 2
+    },
+    {
+      "name": "clun全量直播",
+      "type": 0,
+      "url": "https://clun.top/lib/iptv.m3u",
+      "playerType": 1
     }
   ],
   "parses": [
