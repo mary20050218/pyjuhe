@@ -1073,6 +1073,12 @@
       "type": 0,
       "url": "https://clun.top/lib/iptv.m3u",
       "playerType": 1
+    },
+    {
+      "name": "咪咕备用",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/mary20050218/pyjuhe@main/tvbox_migu_061899.m3u",
+      "playerType": 2
     }
   ],
   "parses": [
